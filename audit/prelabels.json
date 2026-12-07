@@ -1,0 +1,722 @@
+{
+  "S001": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Textbook states IBS diagnosis is made \"after exclusion of demonstrable structural abnormalities.\""
+  },
+  "S002": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies obesity and chest wheezing in Brazilian adolescents, not sports participation."
+  },
+  "S003": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "EURODIAB patients had poor adherence to fibre (1.4-2.4%) and saturated fat (11-13%) recommendations."
+  },
+  "S004": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses general acupuncture complications, not needle count for neck pain efficacy."
+  },
+  "S005": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "\"No differences before or after the PEP were detected\" in obstetric practice."
+  },
+  "S006": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "yes",
+    "why": "Post-treatment fear of recurrence was \"directly predicted by pre-treatment fears and optimism.\""
+  },
+  "S007": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Textbook states standard evaluation of suspected renal cell tumors includes abdomen and pelvis CT."
+  },
+  "S008": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses heterotopic ossification and ectopic bone, not third molar extraction or PRP."
+  },
+  "S009": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage investigates viral serology in benign paroxysmal positional vertigo, not STI sampling."
+  },
+  "S010": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "\"Treated hypothyroidism was not associated with any increase in maternal, fetal, or neonatal complications.\""
+  },
+  "S011": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Long-distance/high-volume centers had lower 30-day, 90-day, and 5-year mortality than short-distance/low-volume centers."
+  },
+  "S012": {
+    "same": "same",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "VEGF predicted survival (OR 6.07), but its association with venous invasion is not reported."
+  },
+  "S013": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Cough, dyspnea, sputum, and wheeze had significant ORs (1.79-2.59) for airways obstruction."
+  },
+  "S014": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses mandibular fracture fixation, not acetabular fractures or total hip arthroplasty."
+  },
+  "S015": {
+    "same": "same",
+    "est": "inference",
+    "own": "yes",
+    "why": "AFOP lung lesions diminished after immunosuppressive therapy (ATG and cyclosporine) for aplastic anemia."
+  },
+  "S016": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "ISF meropenem concentrations were much lower than plasma (peak 13.6 vs 40.7 mg/L; 63-69% penetration)."
+  },
+  "S017": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "505 patients had laparoscopic myomectomy without size/number/location exclusions and only one conversion."
+  },
+  "S018": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Strategy instruction produced substantial direct and transfer effects on general text comprehension."
+  },
+  "S019": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "A. schaalii >=10^6 CFU/mL was found by culture and PCR in two children with UTI."
+  },
+  "S020": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage evaluates bedside swallowing assessment after acute stroke, not acute vertigo in ED."
+  },
+  "S021": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses age effects in major depressive disorder, not personality disorder and coping style."
+  },
+  "S022": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses pediatric growth patterns and midparental height, not adult body circumferences."
+  },
+  "S023": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Causality of aripiprazole for pathological gambling was rated \"possible\" in 7 of 8 cases."
+  },
+  "S024": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage surveys renal transplantation policies for HIV patients, not oral mucocele or ranula."
+  },
+  "S025": {
+    "same": "same",
+    "est": "inference",
+    "own": "maybe",
+    "why": "Viable germ cell elements were found in 14% of remnants, providing mixed evidence on surgery."
+  },
+  "S026": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Indexing EOA by patient aortic annulus area adjusts for anatomy and valve dimension differences."
+  },
+  "S027": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses general gadolinium breast MRI and PET, not chemical shift MRI."
+  },
+  "S028": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage notes ruptured appendix increases ectopic pregnancy risk (with one dissenting study), not tubal infertility."
+  },
+  "S029": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage is about colonoscopy after acute diverticulitis, not prostate morphology or HoLEP."
+  },
+  "S030": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Pelvic ultrasound reproducibly measured rectal diameter and fecal load before and after constipation treatment."
+  },
+  "S031": {
+    "same": "related",
+    "est": "inference",
+    "own": "yes",
+    "why": "Textbook states \"Lipase is the single best enzyme to measure for the diagnosis of acute pancreatitis.\""
+  },
+  "S032": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "No significant difference in 8-year survival (p=.64) or local relapse-free survival (p=.57) between biopsy and neck dissection."
+  },
+  "S033": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "21% of trauma patients on therapeutic anticoagulation had complications and 3 died of hemorrhage."
+  },
+  "S034": {
+    "same": "same",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Single case report with normal immunological work-up does not establish whether a causative link exists."
+  },
+  "S035": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies base deficit in traumatic brain injury, not troponin I in pulmonary embolism."
+  },
+  "S036": {
+    "same": "same",
+    "est": "inference",
+    "own": "yes",
+    "why": "Mean time from normal Pap to invasive cancer in women <30 was 15-38 months, shorter than less-frequent intervals."
+  },
+  "S037": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Having an asthma ED visit was \"not associated with fetal gender (OR 1.01, 95% CI 0.85-1.19).\""
+  },
+  "S038": {
+    "same": "related",
+    "est": "direct",
+    "own": "no",
+    "why": "Waiting <12 hours showed no significant difference in outcomes except slightly longer hospital stay."
+  },
+  "S039": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Abstainer offspring drank less (nonsignificant across quintiles), while drinking levels were weakly or not associated."
+  },
+  "S040": {
+    "same": "related",
+    "est": "direct",
+    "own": "no",
+    "why": "\"When therapy is discontinued, reactivation is the rule. Therefore, these patients require long-term therapy.\""
+  },
+  "S041": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies routine follow-up for recurrent endometrial cancer, not ultrasound in constipated children."
+  },
+  "S042": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Web-based systems play a major role in guiding treatment, but use varies with clinician and environmental barriers."
+  },
+  "S043": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage describes BMI percentile definitions in children, not parental recall or understanding."
+  },
+  "S044": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage gives general overview of amblyopia management without mentioning choroidal thickness."
+  },
+  "S045": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Neopuff failed to reach set peak pressures and caused seriously elevated PEEP in the infant model."
+  },
+  "S046": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "PIBS prescribed and delivered doses correlated strongly, but ICRU rectovaginal point dose decreased significantly."
+  },
+  "S047": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Overall restoration probability reduction was nonsignificant, though significant for decayed/unsatisfactory teeth and confounded by dentist supply."
+  },
+  "S048": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "maybe",
+    "why": "Only a \"statistically non-significant trend\" (p=0.1) toward higher rupture of large aneurysms (>7 cm) was observed."
+  },
+  "S049": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Older patients had similar clinic wait times and faster endarterectomy, but slower CT and fewer MRIs/Dopplers."
+  },
+  "S050": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies cervical spondylotic amyotrophy, not spinal cord sarcoidosis."
+  },
+  "S051": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "20% of biological alcoholic parents' offspring vs 5% of controls became alcoholics by age 25-29."
+  },
+  "S052": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "\"Manual thrombectomy in primary PCI is associated with improved myocardial perfusion and a reduction in mortality.\""
+  },
+  "S053": {
+    "same": "same",
+    "est": "inference",
+    "own": "yes",
+    "why": "All four patients had serum/CSF anti-HTLV-I antibodies and two of three had high HAM/TSP risk."
+  },
+  "S054": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Primary PCI is more effective than fibrinolysis in opening occluded arteries with better clinical outcomes."
+  },
+  "S055": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses HPV-associated oropharyngeal cancer and neck metastasis, not treatment in the elderly."
+  },
+  "S056": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage notes vancomycin MIC has been increasing, but says nothing about whether it is worldwide."
+  },
+  "S057": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies canine-assisted therapy in autism spectrum disorder, not amblyopia."
+  },
+  "S058": {
+    "same": "related",
+    "est": "inference",
+    "own": "yes",
+    "why": "Passage states outcomes after each of the three pull-through operations are similar."
+  },
+  "S059": {
+    "same": "related",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Passage states a role for androgens in female sexual response is \"likely but less well established.\""
+  },
+  "S060": {
+    "same": "related",
+    "est": "direct",
+    "own": "no",
+    "why": "Delaying surgery <12 hours showed no significant difference in outcomes except slightly longer hospital stay."
+  },
+  "S061": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Serum PON 1 was significantly lower in epicardial fat >=7 mm vs <7 mm (p<0.001)."
+  },
+  "S062": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "No differences in nuclear plant exposure between sterile and fertile groups; spermiogram abnormalities were temporary."
+  },
+  "S063": {
+    "same": "same",
+    "est": "inference",
+    "own": "maybe",
+    "why": "Pyloric mucosa fills and obstructs the canal in IHPS, exploring a hypothesized relationship without proving causation."
+  },
+  "S064": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "If squamous cell carcinoma is confirmed on frozen section, \"a neck dissection should be performed.\""
+  },
+  "S065": {
+    "same": "related",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Adverse effects are not increased in most reports with replacement therapy, though one dissenting study found higher risk."
+  },
+  "S066": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Paucigranulocytic asthmatics had increased sputum eosinophils, blood leukocytes, and blood eosinophils versus healthy subjects (p<0.005)."
+  },
+  "S067": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage is a brief fragment on maternal death rates in Ireland and Australia."
+  },
+  "S068": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage states \"Mossy fibers are excitatory\" but does not mention GABA."
+  },
+  "S069": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies undergraduate dental student selection in New Zealand, not general practice MRCGP scores."
+  },
+  "S070": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Composite process measures showed strong negative associations with hospital mortality/morbidity in colorectal cancer (p<0.05)."
+  },
+  "S071": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Overall risk was slightly elevated with wide CI (MH-OR 1.2, 0.82-1.8), reaching significance only in unspecified glassworkers."
+  },
+  "S072": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Only 5.5% exercised adequately, 69.7% skipped meals, 25.7% smoked, and only 23% had up-to-date immunizations."
+  },
+  "S073": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Colon cancer incidence tended to be lower with bezafibrate (0.53% vs 1.13%, two-sided p=0.07; HR 0.47, 95% CI 0.2-1.1)."
+  },
+  "S074": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses antiphospholipid antibodies in lupus myelopathy, not avascular necrosis of bone."
+  },
+  "S075": {
+    "same": "same",
+    "est": "inference",
+    "own": "no",
+    "why": "Preoperative liver biopsy histology predicted portoenterostomy success and failure in 27/31 patients, enabling selective care."
+  },
+  "S076": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses external beam IMRT in gynecologic cancer, not vaginal dose-point brachytherapy evaluation."
+  },
+  "S077": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Passage states \"a single dose of long-acting insulin at bedtime is often effective in combination with metformin.\""
+  },
+  "S078": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Ischemic preconditioning is defined as brief blood flow interruption \"followed by a short reperfusion period, and then a more prolonged period of ischemia.\""
+  },
+  "S079": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Patients given a written sheet scored significantly higher on recall (48% vs 38% correct)."
+  },
+  "S080": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Prior preterm delivery tripled recurrence risk, and \"the causes of prior preterm delivery also recurred.\""
+  },
+  "S081": {
+    "same": "same",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage reports three cases of eyelid-parotid metastasis but makes no statement on screening."
+  },
+  "S082": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Low birth weight/length/head circumference remained associated with low intellectual performance after socioeconomic adjustment and within families."
+  },
+  "S083": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "ACOG recommends considering a single rescue course of antenatal corticosteroids before 34 weeks."
+  },
+  "S084": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Onsite revascularization was not associated with lower 30-day (OR 0.83, CI 0.47-1.45) or 1-year mortality (OR 0.91)."
+  },
+  "S085": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Rescue corticosteroids reduced neonatal RDS (41% vs 62% placebo) and are recommended before 34 weeks."
+  },
+  "S086": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies Ki-67 and neoadjuvant chemotherapy in breast cancer, not pain intensity or opioid response."
+  },
+  "S087": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies micro-CT of maxillary alveolar bone biopsies, not double-oblique CT thickness for the mandible."
+  },
+  "S088": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "\"Manual thrombectomy in primary PCI is associated with improved myocardial perfusion and a reduction in mortality.\""
+  },
+  "S089": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage notes ruptured appendix is associated with ectopic pregnancy (with one dissenting study), but omits tubal infertility."
+  },
+  "S090": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "\"The size and number of fibroids reasonably removed limits the wide application of this approach.\""
+  },
+  "S091": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies delayed diagnosis of anorectal malformations in infants, not endosonography in dyschesia."
+  },
+  "S092": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Grade IV astrocytoma features \"either endothelial proliferation or necrosis in tumor,\" distinguishing it from grade III."
+  },
+  "S093": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage notes laminoplasty is successful in OPLL, without comparing outcomes to degenerative stenosis."
+  },
+  "S094": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "ICU length of stay and non-ICU LOS >10 days were significantly associated with heterotopic ossification."
+  },
+  "S095": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "House staff and nursing staff were less proficient in proper metered-dose inhaler use."
+  },
+  "S096": {
+    "same": "related",
+    "est": "direct",
+    "own": "no",
+    "why": "Malignancy/premalignant change in endometrial polyps is quite low in premenopausal women and higher in postmenopausal women."
+  },
+  "S097": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage studies hereditary factors in nasal polyposis, not sleep bruxism."
+  },
+  "S098": {
+    "same": "same",
+    "est": "inference",
+    "own": "maybe",
+    "why": "Serial segmental artery sacrifice without reimplantation preserved evoked potentials in 99/100 patients, with 2% paraplegia."
+  },
+  "S099": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "DSM-5 designates the delusional variant as \"body dysmorphic disorder with the absent insight/delusional specifier.\""
+  },
+  "S100": {
+    "same": "related",
+    "est": "direct",
+    "own": "yes",
+    "why": "Staple line reinforcement and bougie size <38 French were associated with higher leak rates in sleeve gastrectomy."
+  },
+  "S101": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "yes",
+    "why": "II genotype had higher insulin, higher proinsulin, and lower insulin sensitivity (HOMA 29.4% vs 56.4% for DD) in NIDDM."
+  },
+  "S102": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "CA72-4 values differed markedly between ovarian cancer (71.0%) and endometriosis (13.8%) (P<0.0001)."
+  },
+  "S103": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "no",
+    "why": "After confounding adjustment, adult MD rates did not significantly differ between MD-only and comorbid MD/AUD groups."
+  },
+  "S104": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Postoperative symptom scores, flow rates, and complications were similar between bilobar and trilobar prostates."
+  },
+  "S105": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "Minimally invasive neochordal repair achieved a 99.8% repair rate with no reoperations or chordal rupture at follow-up."
+  },
+  "S106": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "\"All four ethnic groups exhibit deprivation gradients in all-cause mortality (life expectancy).\""
+  },
+  "S107": {
+    "same": "same",
+    "est": "direct",
+    "own": "yes",
+    "why": "\"The concept of a HSK was generally viewed as positive,\" with benefits in access, comfort, and empowerment."
+  },
+  "S108": {
+    "same": "related",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Passage notes >80% infection-free survival \"only if\" four specific conditions (acute, stable, susceptible, good tissue) are met."
+  },
+  "S109": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Scores on all parameters showed no differences between clerkships with and without general surgery."
+  },
+  "S110": {
+    "same": "related",
+    "est": "inference",
+    "own": "yes",
+    "why": "Textbook states \"Lipase is the single best enzyme to measure for the diagnosis of acute pancreatitis.\""
+  },
+  "S111": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "no",
+    "why": "Low Dice similarity indices (0.20-0.36) and decreasing similarity at high activity existed between 18F-FDG and hypoxia tracer 14C-EF3."
+  },
+  "S112": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Station 9 metastasis rate was 3.45%, omitting it did not impair staging in 99.63%, and it did not affect survival."
+  },
+  "S113": {
+    "same": "related",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage states \"Mossy fibers are excitatory\" without mentioning GABA."
+  },
+  "S114": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses migration of ingested fish bone foreign bodies, not preserving dead bodies with alcohol."
+  },
+  "S115": {
+    "same": "same",
+    "est": "contradicts",
+    "own": "no",
+    "why": "Stopping pamidronate caused precipitous BMD loss and new stress fractures in the child."
+  },
+  "S116": {
+    "same": "same",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "99mTc-WBC scan detected most colitis cases, whereas 81% of UGI-SBFT studies were normal in true-positive scans."
+  },
+  "S117": {
+    "same": "unrelated",
+    "est": "insufficient",
+    "own": "cant",
+    "why": "Passage discusses perioperative fluid management and ERAS protocols, not meropenem concentrations."
+  },
+  "S118": {
+    "same": "same",
+    "est": "direct",
+    "own": "maybe",
+    "why": "Staging laparoscopy had low yield for unresectability (7%, accuracy 27%) but contralateral biopsy changed management in 17%."
+  },
+  "S119": {
+    "same": "same",
+    "est": "direct",
+    "own": "no",
+    "why": "Clinical variables did not differ except pretreatment saturation, and discriminant analysis predicted only 15% of pathologic radiographs."
+  },
+  "S120": {
+    "same": "same",
+    "est": "inference",
+    "own": "yes",
+    "why": "LRT and SLT together abolished waiting-list deaths, and LRT had lower primary nonfunction (2.3% vs 12%) and ALT."
+  }
+}

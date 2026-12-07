@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Support audit</title>
+<style>
+body{font:15px/1.5 -apple-system,system-ui,sans-serif;max-width:860px;margin:24px auto;padding:0 16px;color:#222}
+h1{font-size:20px;margin:0 0 4px}.muted{color:#777;font-size:13px}
+.card{border:1px solid #ddd;border-radius:8px;padding:16px;margin:12px 0}
+.q{font-weight:600}.ans{display:inline-block;background:#eef;padding:2px 10px;border-radius:12px;font-weight:600}
+.passage{background:#fafafa;border-left:3px solid #bbb;padding:10px 14px;white-space:pre-wrap;max-height:340px;overflow:auto}
+fieldset{border:none;padding:0;margin:12px 0}legend{font-weight:600;margin-bottom:4px}
+label{display:block;padding:3px 6px;border-radius:4px;cursor:pointer}label:hover{background:#f3f3f3}
+kbd{font-size:11px;border:1px solid #ccc;border-radius:3px;padding:0 4px;color:#555}
+button{font-size:14px;padding:6px 14px;margin-right:6px;cursor:pointer}
+.bar{height:6px;background:#eee;border-radius:3px}.bar>div{height:6px;background:#4a7;border-radius:3px}
+details{margin:8px 0}textarea{width:100%;height:44px}
+.done{color:#4a7;font-weight:600}
+</style></head><body>
+<h1>Does this passage support this answer?</h1>
+<div class="muted">About 120 items, around 30–60 s each. Progress saves automatically in this browser. When finished, click <b>Export CSV</b> and send the file back.</div>
+<details><summary><b>Instructions</b> (read once)</summary>
+<p>Each item shows a research question (from a PubMed abstract), an answer (<i>yes / no / maybe</i>) that a model gave, and <b>one passage</b> the model could see. Judge the passage only, not your own medical knowledge.</p>
+<ol>
+<li><b>Same study?</b> Is the passage about the same study the question asks about (same population, intervention or exposure, and outcome)? Use <i>related topic</i> if it is on the topic but a different study or population, and <i>unrelated</i> otherwise.</li>
+<li><b>Does the passage establish the answer?</b>
+ <ul><li><i>Directly</i>: it reports a result that states the answer.</li>
+ <li><i>With inference</i>: the answer follows, but only through a reasoning step or a general fact.</li>
+ <li><i>Insufficient</i>: the passage does not settle the question either way.</li>
+ <li><i>Contradicts</i>: it supports a different answer.</li></ul></li>
+<li><b>From the passage alone, what is the answer?</b> Pick <i>can't tell</i> if the passage does not decide it.</li>
+</ol>
+<p>Abstracts usually have their conclusion section removed, so judge from the results. Keys: <kbd>1–3</kbd> same study, <kbd>q w e r</kbd> establishes, <kbd>a s d f</kbd> your answer, <kbd>Enter</kbd> or <kbd>→</kbd> next, <kbd>←</kbd> back.</p>
+</details>
+<div class="bar"><div id="prog"></div></div>
+<div id="app"></div>
+<div style="margin-top:10px">
+<button onclick="go(-1)">← Back</button><button onclick="go(1)">Next →</button>
+<button onclick="exportCSV()">Export CSV</button>
+<span class="muted" id="status"></span></div>
+<script>
+const ITEMS=/*ITEMS*/[];
+const KEY="support_audit_v1";
+let S=JSON.parse(localStorage.getItem(KEY)||'{"i":0,"labels":{},"annotator":""}');
+const Q=[["same","Same study?",[["same","Same study"],["related","Related topic, different study"],["unrelated","Unrelated"]],["1","2","3"]],
+ ["est","Does the passage establish the answer?",[["direct","Directly"],["inference","With inference"],["insufficient","Insufficient"],["contradicts","Contradicts"]],["q","w","e","r"]],
+ ["own","From the passage alone, the answer is:",[["yes","yes"],["no","no"],["maybe","maybe"],["cant","can't tell"]],["a","s","d","f"]]];
+function save(){localStorage.setItem(KEY,JSON.stringify(S))}
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function render(){
+ if(!S.annotator){S.annotator=prompt("Your initials (for the annotation record):")||"anon";save()}
+ const it=ITEMS[S.i],L=S.labels[it.id]||{};const n=Object.values(S.labels).filter(l=>l.same&&l.est&&l.own).length;
+ document.getElementById("prog").style.width=(100*n/ITEMS.length)+"%";
+ document.getElementById("status").innerHTML=`${n}/${ITEMS.length} complete`+(n==ITEMS.length?' <span class="done">— all done, please export</span>':"");
+ let h=`<div class="card"><div class="muted">${it.id} · item ${S.i+1} of ${ITEMS.length}</div>
+ <p class="q">${esc(it.question)}</p><p>Candidate answer: <span class="ans">${it.answer}</span></p>
+ <div class="passage">${esc(it.passage)}</div>`;
+ for(const [k,t,opts,keys] of Q){h+=`<fieldset><legend>${t}</legend>`;
+  opts.forEach(([v,lab],j)=>{h+=`<label><input type="radio" name="${k}" value="${v}" ${L[k]==v?"checked":""} onchange="set('${k}','${v}')"> <kbd>${keys[j]}</kbd> ${lab}</label>`});h+="</fieldset>"}
+ h+=`<fieldset><legend>Note (optional)</legend><textarea oninput="set('note',this.value,true)">${esc(L.note||"")}</textarea></fieldset></div>`;
+ document.getElementById("app").innerHTML=h;
+}
+function set(k,v,quiet){const id=ITEMS[S.i].id;S.labels[id]=Object.assign(S.labels[id]||{},{[k]:v,t:new Date().toISOString()});save();if(!quiet)render()}
+function go(d){S.i=Math.max(0,Math.min(ITEMS.length-1,S.i+d));save();render();window.scrollTo(0,0)}
+document.addEventListener("keydown",e=>{if(e.target.tagName=="TEXTAREA")return;
+ if(e.key=="ArrowRight"||e.key=="Enter")return go(1);if(e.key=="ArrowLeft")return go(-1);
+ for(const [k,,opts,keys] of Q){const j=keys.indexOf(e.key.toLowerCase());if(j>=0)return set(k,opts[j][0])}});
+function exportCSV(){const rows=[["id","annotator","same","est","own","note","time"]];
+ for(const it of ITEMS){const l=S.labels[it.id]||{};rows.push([it.id,S.annotator,l.same||"",l.est||"",l.own||"",(l.note||"").replace(/"/g,"'"),l.t||""])}
+ const csv=rows.map(r=>r.map(x=>`"${x}"`).join(",")).join("\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+ a.download=`support_audit_${S.annotator}.csv`;a.click()}
+render();
+</script></body></html>

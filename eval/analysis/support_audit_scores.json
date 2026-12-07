@@ -1,0 +1,118 @@
+{
+ "n_labelled": 120,
+ "strict": {
+  "tp": 46,
+  "fp": 14,
+  "fn": 19,
+  "tn": 41,
+  "verifier_precision": 0.7666666666666667,
+  "verifier_recall": 0.7076923076923077,
+  "specificity": 0.7454545454545455,
+  "agreement": 0.725,
+  "by_arm": {
+   "none": {
+    "acc_sup": 12,
+    "rej_unsup": 15,
+    "acc_unsup": 3
+   },
+   "swap": {
+    "rej_unsup": 15,
+    "acc_unsup": 5,
+    "acc_sup": 10
+   },
+   "gold": {
+    "rej_sup": 19,
+    "acc_sup": 24,
+    "rej_unsup": 11,
+    "acc_unsup": 6
+   }
+  }
+ },
+ "lenient": {
+  "tp": 53,
+  "fp": 7,
+  "fn": 29,
+  "tn": 31,
+  "verifier_precision": 0.8833333333333333,
+  "verifier_recall": 0.6463414634146342,
+  "specificity": 0.8157894736842105,
+  "agreement": 0.7,
+  "by_arm": {
+   "none": {
+    "acc_sup": 13,
+    "rej_sup": 2,
+    "rej_unsup": 13,
+    "acc_unsup": 2
+   },
+   "swap": {
+    "rej_unsup": 15,
+    "acc_unsup": 3,
+    "acc_sup": 12
+   },
+   "gold": {
+    "rej_sup": 27,
+    "acc_sup": 28,
+    "rej_unsup": 3,
+    "acc_unsup": 2
+   }
+  }
+ },
+ "same_study_by_arm": {
+  "gold": {
+   "same": 56,
+   "related": 4
+  },
+  "none": {
+   "related": 27,
+   "unrelated": 3
+  },
+  "swap": {
+   "unrelated": 10,
+   "related": 19,
+   "same": 1
+  }
+ },
+ "human_est_by_arm_verdict": {
+  "gold/acc": {
+   "direct": 24,
+   "inference": 4,
+   "contradicts": 1,
+   "insufficient": 1
+  },
+  "gold/rej": {
+   "direct": 19,
+   "inference": 8,
+   "insufficient": 1,
+   "contradicts": 2
+  },
+  "none/acc": {
+   "direct": 12,
+   "insufficient": 2,
+   "inference": 1
+  },
+  "none/rej": {
+   "inference": 2,
+   "insufficient": 13
+  },
+  "swap/acc": {
+   "insufficient": 3,
+   "inference": 2,
+   "direct": 10
+  },
+  "swap/rej": {
+   "insufficient": 15
+  }
+ },
+ "human_own_answer_matches_label": {
+  "n": 97,
+  "acc": 0.4742268041237113
+ },
+ "review": {
+  "n_prefilled": 100,
+  "n_changed": 24,
+  "est_changed": 2,
+  "scratch_n": 20,
+  "scratch_est_agree_with_model": 0.4,
+  "prefilled_est_agree_with_model": 0.98
+ }
+}
