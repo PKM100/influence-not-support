@@ -8,7 +8,7 @@ Counterfactual retrieval gates admit evidence when it changes the model's answer
 repository shows that this signal measures *influence*, not *support*. It contains everything
 needed to rerun or re-analyse the experiments E8–E11 and the manual support audit.
 
-Companion work: [MUG](https://github.com/PKM100/mug) (Marginal-Utility Gating), the method this paper evaluates.
+Companion work: MUG (Marginal-Utility Gating), the method this paper evaluates: [paper (arXiv:2612.09200)](https://arxiv.org/abs/2612.09200), [code](https://github.com/PKM100/mug).
 
 ## Contents
 
