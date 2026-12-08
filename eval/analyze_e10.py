@@ -350,6 +350,7 @@ def write_outputs(summ: dict, tag: str):
         m[f"Holm{k.replace('1', 'One').replace('2', 'Two').replace('3', 'Three')}"] = fp(v, "p_{\\text{Holm}}")
     m["MovBudget"] = f"${100 * B['natural_budget']['answer movement (gpt-4.1)']:.0f}\\%$"
     m["ScoutBudget"] = f"${100 * B['natural_budget']['scout admission (4o-mini flip)']:.0f}\\%$"
+    m["OracleMax"] = f"${max(B['curves']['oracle (upper bound)']):.3f}$"
     (OUT / f"macros_{tag}.tex").write_text("".join(f"\\newcommand{{\\{T}{k}}}{{{v}}}\n" for k, v in m.items()))
 
 
